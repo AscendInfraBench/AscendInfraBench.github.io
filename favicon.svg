@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="ascend-die" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2183A"/>
+      <stop offset="55%" stop-color="#CE0E2D"/>
+      <stop offset="100%" stop-color="#9E0921"/>
+    </linearGradient>
+  </defs>
+  <!-- NPU Silicon IC Pins -->
+  <g fill="#B5122C">
+    <rect x="9.5" y="1.5" width="2.2" height="4.5" rx="0.9"/>
+    <rect x="14.9" y="1.5" width="2.2" height="4.5" rx="0.9"/>
+    <rect x="20.3" y="1.5" width="2.2" height="4.5" rx="0.9"/>
+    <rect x="9.5" y="26" width="2.2" height="4.5" rx="0.9"/>
+    <rect x="14.9" y="26" width="2.2" height="4.5" rx="0.9"/>
+    <rect x="20.3" y="26" width="2.2" height="4.5" rx="0.9"/>
+    <rect x="1.5" y="9.5" width="4.5" height="2.2" rx="0.9"/>
+    <rect x="1.5" y="14.9" width="4.5" height="2.2" rx="0.9"/>
+    <rect x="1.5" y="20.3" width="4.5" height="2.2" rx="0.9"/>
+    <rect x="26" y="9.5" width="4.5" height="2.2" rx="0.9"/>
+    <rect x="26" y="14.9" width="4.5" height="2.2" rx="0.9"/>
+    <rect x="26" y="20.3" width="4.5" height="2.2" rx="0.9"/>
+  </g>
+  <!-- Ascend NPU Die Body -->
+  <rect x="5.5" y="5.5" width="21" height="21" rx="4.5" fill="url(#ascend-die)"/>
+  <rect x="7.2" y="7.2" width="17.6" height="17.6" rx="3" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="0.9"/>
+  <!-- Coding Agent Terminal Prompt >_ & Autonomous Pulse -->
+  <path d="M10.4 12.1 L14.9 16 L10.4 19.9" fill="none" stroke="#FFFFFF" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="16.3" y="18.1" width="5.4" height="2.2" rx="1" fill="#FFFFFF"/>
+  <circle cx="20.5" cy="11.5" r="1.5" fill="#FFD4DC"/>
+</svg>
